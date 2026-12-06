@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Velova Media — Portfolio 2026</title>
+<title>Velova Media | Portfolio 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Velova Media — a digital marketing agency. Where brand starts to shine. Branding, motion, reels and strategy: portfolio and company profile 2026.">
+<meta name="description" content="Velova Media, a digital marketing agency. Where brand starts to shine. Branding, motion, reels and strategy: portfolio and company profile 2026.">
 <meta name="theme-color" content="#EFE8DB">
 <link rel="icon" type="image/png" href="img/owl_red.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velova Media">
-<meta property="og:title" content="Velova Media — Portfolio 2026">
+<meta property="og:title" content="Velova Media | Portfolio 2026">
 <meta property="og:description" content="Where brand starts to shine. Branding, motion, reels and strategy for brands across beauty, fashion, retail and services.">
 <meta property="og:url" content="https://velova-media-portfolio.vercel.app/">
 <meta property="og:image" content="https://velova-media-portfolio.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Velova Media — Portfolio 2026">
+<meta name="twitter:title" content="Velova Media | Portfolio 2026">
 <meta name="twitter:image" content="https://velova-media-portfolio.vercel.app/og.jpg">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/f5.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/f3.woff2">
@@ -42,15 +42,10 @@ if(!/[?&](print|frame)(&|=|$)/.test(location.search)){document.documentElement.c
 @page{size:1920px 1080px;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#2b2724}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:var(--body);color:var(--ink);-webkit-font-smoothing:antialiased}
 .page{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--cream) url(img/paper.jpg);page-break-after:always;break-after:page;margin:0 auto}
 body.live{padding:28px 0}
-/* live view: each 1920x1080 slide is fitted to the screen with a transform (.pw sizes the slot, .ps scales the slide).
-   Not CSS zoom: mobile WebKit raises zoomed-down small text to its minimum font size, so text outgrew its boxes on phones. */
-body.live .pw{position:relative;width:calc(1920px*var(--z,1));height:calc(1080px*var(--z,1));margin:0 auto 28px}
-body.live .ps{position:absolute;left:0;top:0;width:1920px;height:1080px;transform:scale(var(--z,1));transform-origin:0 0}
-body.live .page{margin:0;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+body.live .page{zoom:var(--z,1);margin:0 auto 28px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
 .abs{position:absolute}
 .red{color:var(--red)}
 .scr{font-family:var(--scr);color:var(--red);font-weight:400;line-height:1}
@@ -127,8 +122,10 @@ ul.dots li b{font-weight:500;color:var(--red);text-transform:uppercase;font-size
 .svc p{margin:0;font:400 25px/1.28 var(--body)}
 
 /* clientfolio */
-.wm{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;width:340px;height:120px;line-height:1}
-.clogo{max-width:290px;max-height:108px;object-fit:contain}
+.wm{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;width:290px;height:120px;line-height:1}
+.wm .fb{white-space:nowrap;transform:scale(.88)}
+.clogo{max-width:250px;max-height:104px;object-fit:contain}
+.clogo[alt=makeba],.clogo[alt=cafezza]{max-width:260px;max-height:118px}
 
 /* swatch */
 .sw{display:flex;gap:0;align-items:flex-end}
@@ -152,7 +149,7 @@ body.ov .page{background:transparent!important}
 
 @keyframes blurcyc{0%,100%{filter:blur(7px);opacity:.55}50%{filter:blur(0);opacity:1}}
 @keyframes wave{to{stroke-dashoffset:-76}}
-/* rolling word stack (cover) — 6 words, 6s loop, focus passes down the list */
+/* rolling word stack (cover), 6 words, 6s loop, focus passes down the list */
 .wr{position:absolute;left:0;right:0;top:0;font:800 150px/1 var(--sans);letter-spacing:-.045em;white-space:nowrap;text-align:center}
 .wr .wt{position:relative;display:inline-block}
 .wr i{font-style:normal;font-weight:700;position:absolute;right:100%;top:0;margin-right:26px;color:var(--red);opacity:0}
@@ -210,6 +207,8 @@ html.fw:not(.fr) body::after{content:'VELOVA MEDIA';position:fixed;inset:0;displ
 .hud b{color:var(--red);font-weight:700}
 .hud button{width:34px;height:34px;border-radius:50%;border:0;background:var(--red);color:#fff;font:700 16px var(--sans);cursor:pointer}
 .hud button:hover{background:var(--red2)}
+.hud a.pdfdl{margin-left:6px;padding:9px 14px;border-radius:30px;border:1.5px solid var(--red);color:var(--red);font:700 13px var(--sans);letter-spacing:.14em;text-decoration:none}
+.hud a.pdfdl:hover{background:var(--red);color:#fff}
 @media print{ *{animation:none!important} }
 body.print *{animation:none!important}
 .hid{display:none}
@@ -252,7 +251,7 @@ const PRINT = Q.has('print'), CAP = Q.has('frame'), LIVE = !PRINT && !CAP;
 document.body.classList.add(PRINT ? 'print' : CAP ? 'capmode' : 'live'); if(Q.has('ov')){ document.body.classList.add('ov'); document.documentElement.style.background='transparent'; document.body.style.background='transparent'; }
 if(Q.has('mqd')) document.documentElement.style.setProperty('--mqd', Q.get('mqd')+'s');
 const owl = (c='',s='',col='red') => `<img class="owl ${c}" src="img/owl_${col}.png" style="${s}" alt="Velova Media">`;
-const media = (id, cls='') => `<img class="m ${cls}" src="img/${id}.jpg" data-v="${id.slice(0,4)}" alt="">`;
+const media = (id, cls='') => `<img class="m ${cls}" src="img/${id}.jpg" ${/^v\d{3}_/.test(id) ? `data-v="${id.slice(0,4)}"` : ''} alt="">`;
 const IG = `<div class="ig"><span><svg><use href="#i-heart"/></svg><svg><use href="#i-cmt"/></svg><svg><use href="#i-send"/></svg></span><svg><use href="#i-save"/></svg></div>`;
 const post = (id,w,h,extra='') => `<div class="post" style="width:${w}px;${extra}"><div class="ph" style="height:${h}px">${media(id)}</div>${IG}</div>`;
 const phone = (id,handle,w=340,h=700,extra='') => `<div class="phone" style="width:${w}px;height:${h}px;${extra}"><div class="isl"></div><div class="scrn">${media(id)}<div class="phtop">${handle}</div><div class="bot"></div><div class="side"><svg><use href="#i-heart"/></svg><svg><use href="#i-cmt"/></svg><svg><use href="#i-send"/></svg></div><div class="bar"></div></div></div>`;
@@ -272,27 +271,27 @@ const BRANDS = {
  ybp:{ name:'YBP SKIN', sub:'social media design', handle:'ybp.skin', imgs:['v035_a','v036_b','v041_a'], phone:'v035_a', grid:['v034_a','v037_a','v038_a','v039_b','v041_b','v045_a'], strip:['v043_a','v045_a','v042_a','v040_a'],
    tags:['SOCIAL MEDIA','REELS','CONTENT STRATEGY'],
    meta:[['Client','@ybp.skin'],['Platform','Instagram & Meta'],['Role','Social Media Marketing'],['Timeline','Sept 2024 – Present']],
-   text:['We manage the social presence of YBP Skin — a plant-led skincare brand — with a minimal, clean tone that lets the products and the rituals do the talking.',
+   text:['We manage the social presence of YBP Skin, a plant-led skincare brand, with a minimal, clean tone that lets the products and the rituals do the talking.',
          'Content is built around skin rituals, behind-the-scenes stories and ingredient education. Reels use trending audio and product-led storytelling, while savable carousels turn ingredient deep-dives into how-to content.'],
    goal:'To increase authentic engagement and educate the audience on product benefits while maintaining a minimal, clean brand tone.',
    strategy:['Designed a content plan with a focus on skin rituals, behind-the-scenes stories and ingredient education.','Created Reels using trending audios and product-led storytelling.','Used “savable” carousels for ingredient deep-dives and how-to content.'],
-   palette:['#17343A','#2F7F7A','#D98A2B','#EFE6D6'], pal:'Drawn from the brand’s own world — deep botanical teal and ink, warm amber from honey and plant oils, and a soft cream that keeps every frame calm, clean and skin-first.' },
+   palette:['#17343A','#2F7F7A','#D98A2B','#EFE6D6'], pal:'Drawn from the brand’s own world: deep botanical teal and ink, warm amber from honey and plant oils, and a soft cream that keeps every frame calm, clean and skin-first.' },
  skin:{ name:'SKINBUZZ TATTOO STUDIO', sub:'social media design', handle:'skinbuzz_tattoo', imgs:['v050_a','v004_b','v048_a'], phone:'v050_b', grid:['v004_a','v024_a','v026_b','v048_a','v049_a','v023_a'], strip:['v048_b','v049_b','v026_a','v024_b'],
    tags:['SOCIAL MEDIA','REELS','META ADS'],
    meta:[['Client','@skinbuzz_tattoo'],['Platform','Instagram & Meta Ads'],['Role','Social Media Management & Performance Marketing'],['Focus','Local visibility · Ahmedabad']],
-   text:['Skinbuzz is a tattoo and piercing studio that lives on craft. Our job is to show that craft — the artists, the process and the stories people carry on their skin — in a way that builds trust before anyone walks in.',
+   text:['Skinbuzz is a tattoo and piercing studio that lives on craft. Our job is to show that craft, the artists, the process and the stories people carry on their skin, in a way that builds trust before anyone walks in.',
          'We built a reel-first direction with client journeys, studio culture and educational content, and supported it with Meta Ads to reach the right local audience.'],
    goal:'To establish a strong, trustworthy digital presence for the studio and turn local attention into walk-ins and bookings.',
    strategy:['Reel-led storytelling around the artists, the process and finished pieces.','Testimonials and educational content to build credibility.','Meta Ads to reach relevant local audiences.'],
-   palette:['#0F0E0E','#3A3735','#E7E1D6','#B3202A'], pal:'Monochrome ink and bone with a single blood-red accent — the same restraint a good tattoo has. Skin tones and linework always stay the hero.' },
+   palette:['#0F0E0E','#3A3735','#E7E1D6','#B3202A'], pal:'Monochrome ink and bone with a single blood-red accent, the same restraint a good tattoo has. Skin tones and linework always stay the hero.' },
  tru:{ name:'TOYS“R”US MIDDLE EAST', sub:'social media design', handle:'toysrus.me', imgs:['v057_a','v059_a','v060_a'], phone:'v057_b', grid:['v057_a','v059_a','v060_a','v057_b','v059_b','v060_b'], strip:['v057_a','v059_b','v060_b','v057_b'],
    tags:['SOCIAL MEDIA','REELS','CHARACTER CONTENT'],
    meta:[['Client','Toys“R”Us Middle East'],['Platform','Instagram'],['Role','Social Media Marketing'],['Category','Global toy retail']],
-   text:['A global toy brand needs content that feels as playful as the aisle it lives in. We shaped a joyful, character-led Instagram presence for the Middle East — fun enough for kids, smart enough for the parents scrolling.',
+   text:['A global toy brand needs content that feels as playful as the aisle it lives in. We shaped a joyful, character-led Instagram presence for the Middle East, fun enough for kids, smart enough for the parents scrolling.',
          'The mix runs from animated mascot reels and seasonal moments to product showcases and in-store storytelling.'],
    goal:'To enhance digital presence and create playful, high-engagement content for a diverse Middle East audience.',
    strategy:['Playful storytelling led by recognisable characters and mascots.','Seasonal and gifting moments planned in advance.','In-store and product content that drives footfall.'],
-   palette:['#F2A51F','#1F5FBF','#58A545','#F7EFE0'], pal:'Bright, sunny and unapologetically toy-box — warm giraffe yellow, playground blue and park green over a clean warm white.' }
+   palette:['#F2A51F','#1F5FBF','#58A545','#F7EFE0'], pal:'Bright, sunny and unapologetically toy-box: warm giraffe yellow, playground blue and park green over a clean warm white.' }
 };
 const DUO = [
  [ {name:'ILEM JAPAN', sub:'skincare · lifestyle', d:'Quiet Japanese rituals, slow product moments and a calm community voice.', tags:['REELS','PRODUCT STYLING'], ids:['v005_a','v030_a','v031_a']},
@@ -301,18 +300,18 @@ const DUO = [
    {name:'FILLR BY DR. F', sub:'aesthetic clinic', d:'Launch and everyday content for a premium aesthetic clinic in Chennai.', tags:['LAUNCH','REELS'], ids:['v013_a','v014_b','v016_a']} ],
  [ {name:'DR. SOWNYA’S DENTAL CARE', sub:'dental practice', d:'Approachable, educational dentistry content that builds trust and visibility.', tags:['EDUCATION','REELS'], ids:['v017_a','v018_a','v019_b']},
    {name:'BMUSICIAN', sub:'music education', d:'Faculty and student stories for an online Carnatic and Indian music platform.', tags:['REELS','AUTHORITY'], ids:['v020_a','v021_a','v022_a']} ],
- [ {name:'ALORAA', sub:'home décor', d:'Craft, material and styling — décor content shot to feel lived-in and warm.', tags:['PRODUCT STYLING','REELS'], ids:['v063_a','v052_a','v065_a']},
+ [ {name:'ALORAA', sub:'home décor', d:'Craft, material and styling, décor content shot to feel lived-in and warm.', tags:['PRODUCT STYLING','REELS'], ids:['v063_a','v052_a','v065_a']},
    {name:'NUTRAJ INDIA', sub:'nutrition · snacking', d:'Festive, snackable and shareable content for a legacy nutrition brand.', tags:['REELS','CAMPAIGNS'], ids:['v056_a','v058_a','v061_b']} ],
 ];
 
 /* ---------- pages ---------- */
 const deck = [];
 
-/* 1 — COVER */
+/* 1, COVER */
 deck.push(pg(`
   <div class="abs" style="left:90px;top:62px;display:flex;align-items:center;gap:18px;color:var(--ink)">${owl('','width:34px;height:50px;color:var(--red)')}
     <div style="font:700 20px var(--sans);letter-spacing:.32em">VELOVA MEDIA</div></div>
-  <div class="abs" style="right:90px;top:74px;font:500 19px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)">Portfolio &amp; Company Profile &nbsp;—&nbsp; 2026</div>
+  <div class="abs" style="right:90px;top:74px;font:500 19px var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)">Portfolio &amp; Company Profile &nbsp;·&nbsp; 2026</div>
   <div class="abs" style="left:110px;top:222px;font:400 40px var(--body);color:var(--ink);z-index:3">welcome to our</div>
   <div class="abs" style="left:300px;top:128px;font:400 470px/1 var(--hero);color:var(--red);white-space:nowrap">portfolio</div>
   <div class="abs" style="left:1060px;top:478px;font:400 46px var(--body);color:var(--ink);white-space:nowrap">where <span style="color:var(--red)">brand</span> starts to shine</div>
@@ -334,10 +333,10 @@ deck.push(pg(`
   <div class="abs" style="left:1250px;top:110px">${post('v035_a',200,330)}</div>
   <div class="abs" style="left:1470px;top:300px">${post('v021_a',200,330)}</div>
   <div class="abs" style="left:1690px;top:150px">${post('v050_b',200,330)}</div>
-  <div class="abs" style="left:1250px;top:720px;width:560px;font:400 28px/1.34 var(--body)">That’s the idea behind everything Velova Media makes — strategy with storytelling, so every post carries a purpose and the brand’s own voice.</div>
+  <div class="abs" style="left:1250px;top:720px;width:560px;font:400 28px/1.34 var(--body)">That’s the idea behind everything Velova Media makes: strategy with storytelling, so every post carries a purpose and the brand’s own voice.</div>
 `));
 
-/* 2 — ABOUT */
+/* 2, ABOUT */
 deck.push(pg(`
   <div class="abs h-scr" style="left:96px;top:78px;font-size:86px">About</div>
   <div class="abs h-ser" style="left:196px;top:136px;font-size:70px">Us</div>
@@ -346,7 +345,7 @@ deck.push(pg(`
     <div style="margin:0 0 0 0;height:318px;overflow:hidden;position:relative;display:flex;gap:0">
       <div style="flex:1;overflow:hidden">${media('v013_a')}</div><div style="flex:1;overflow:hidden">${media('v035_a')}</div><div style="flex:1;overflow:hidden">${media('v021_a')}</div>
       <div style="position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(#0000,#EDE7DA)"></div></div>
-    <div class="txt" style="margin-top:78px">Velova Media is a <i>digital marketing agency</i> built around thoughtful, high-impact social presence for modern brands. <i>Since 2024</i> we have led end-to-end execution — campaign ideation and copywriting, reel production, visual direction and performance analysis.<br><br>We believe strong brands aren’t just seen; they’re <i>felt, remembered and trusted.</i> So every post carries a clear purpose, a point of view and the brand’s own voice.</div>
+    <div class="txt" style="margin-top:78px">Velova Media is a <i>digital marketing agency</i> built around thoughtful, high-impact social presence for modern brands. <i>Since 2024</i> we have led end-to-end execution: campaign ideation and copywriting, reel production, visual direction and performance analysis.<br><br>We believe strong brands aren’t just seen; they’re <i>felt, remembered and trusted.</i> So every post carries a clear purpose, a point of view and the brand’s own voice.</div>
     <div class="seal" style="left:-30px;top:252px;transform:rotate(-8deg)">V</div>
   </div>
   <!-- what we do -->
@@ -371,13 +370,13 @@ deck.push(pg(`
     <div class="h-ser" style="font-size:54px;margin-top:40px">Other <span class="h-scr" style="font-size:62px">tools</span></div>
     <div style="margin-top:14px;font:600 26px var(--sans);line-height:2">Meta Business Suite<br>Instagram Insights<br>CapCut<br>Notion</div>
     <div class="h-ser" style="font-size:54px;margin-top:30px">Industries</div>
-    <ul class="dots" style="margin-top:10px"><li>Beauty &amp; wellness</li><li>Real estate</li><li>Lifestyle &amp; fashion</li><li>Food &amp; retail · service brands</li></ul>
+    <ul class="dots" style="margin-top:10px"><li>Beauty &amp; wellness</li><li>Real estate</li><li>Lifestyle &amp; fashion</li><li>Restaurants, cafes &amp; retail · solar &amp; service brands</li></ul>
     <div class="h-ser" style="font-size:54px;margin-top:20px">Reach</div>
     <div style="font:400 26px/1.4 var(--body);margin-top:6px;display:flex;gap:10px;align-items:flex-start"><svg style="width:26px;height:26px;color:var(--red);flex:none;margin-top:5px"><use href="#i-pin"/></svg><span>India · working with brands worldwide</span></div>
   </div>
 `));
 
-/* 3 — CLIENTFOLIO (real logo in /logos/<slug>.png when present, typographic fallback otherwise) */
+/* 3, CLIENTFOLIO (real logo in /logos/<slug>.png when present, typographic fallback otherwise) */
 const CL = [
  ['ybp','YBP SKIN','font:500 54px var(--serif);letter-spacing:.14em;color:#1b3a3c'],
  ['ilem','ILEM <span style="font-weight:300">JAPAN</span>','font:800 44px var(--sans);letter-spacing:.16em;color:#222'],
@@ -394,35 +393,42 @@ const CL = [
  ['ariso','ARISO','font:400 60px var(--serif);letter-spacing:.34em;color:#8a5d3b'],
  ['goldenera','Golden Era Homes','font:500 40px var(--serif);color:#9a7418'],
  ['bayleaf','Bayleaf Realty','font:600 38px var(--sans);letter-spacing:.02em;color:#2f6a3a'],
+ ['fidato','FIDATO','font:800 52px var(--sans);letter-spacing:.22em;color:#111'],
+ ['kliya','KLIYA','font:800 56px var(--sans);letter-spacing:-.02em;color:#D83B1C'],
+ ['cafezza','CAFEZZA','font:800 46px var(--sans);font-style:italic;color:#2a1d14'],
+ ['nook','Nook Cafe','font:800 52px var(--sans);letter-spacing:.02em;color:#E8471C'],
+ ['makeba','THE HOUSE OF MAKEBA','font:500 30px var(--serif);letter-spacing:.2em;color:#1C4A1F'],
+ ['zodiac','ZODIAC<br><span style="font:600 24px var(--serif)">Energy Limited</span>','font:700 46px/1.05 var(--serif);color:#12306A'],
+ ['gbsolar','<span style="color:#1b5fa8">GB</span> <span style="color:#6fb23a">SOLAR</span>','font:800 46px var(--sans);letter-spacing:.02em'],
 ];
-/* same order as the work sections: Beauty → Fashion & Lifestyle → Retail & Food → Services */
-const ORDER = ['ybp','ilem','bask','ariso','fillr','ivory','skinbuzz','aloraa','bmusician','tru','nutraj','7hour','sownya','goldenera','bayleaf'];
+/* same order as the work sections: Beauty → Fashion & Lifestyle → Restaurants & Cafes → Retail & Food → Lighting → Solar → Services */
+const ORDER = ['ybp','ilem','bask','ariso','fillr','ivory','skinbuzz','aloraa','bmusician','kliya','cafezza','nook','makeba','tru','nutraj','7hour','fidato','zodiac','gbsolar','sownya','goldenera','bayleaf'];
 CL.sort((a,b)=>ORDER.indexOf(a[0])-ORDER.indexOf(b[0]));
-const cell = (i,c) => { const x=110+(i%5)*340, y=440+Math.floor(i/5)*150;
+const cell = (i,c) => { const x=100+(i%6)*290, y=430+Math.floor(i/6)*140;
   return `<div class="wm" style="left:${x}px;top:${y}px"><img class="clogo" src="logos/${c[0]}.png" alt="${c[0]}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="fb" style="display:none;${c[2]}">${c[1]}</span></div>`; };
 deck.push(pg(`
-  ${bracket(80,360,'Client','folio','Brands we’ve shaped, filmed and grown — from skincare and clinics to retail, fashion and music.')}
+  ${bracket(80,360,'Client','folio','Brands we’ve shaped, filmed and grown, from skincare and clinics to restaurants, retail, fashion, music, lighting and solar.')}
   ${CL.map((c,i)=>cell(i,c)).join('')}
 `));
 
-/* 4 — SERVICES */
+/* 4, SERVICES */
 const svc = (n,x,y,t,p) => `<div class="svc" style="left:${x}px;top:${y}px"><div class="n">${n}</div><h3>${t}</h3><p>${p}</p></div>`;
 deck.push(pg(`
-  ${bracket(70,300,'Our','Services','Strategy, content and production under one roof — everything a brand needs to show up with intent.')}
-  ${svc('01',120,390,'Social Media Strategy','Insight-led strategy built around your brand and audience — content pillars, platform direction and a calendar that creates structure, consistency and long-term growth.')}
+  ${bracket(70,300,'Our','Services','Strategy, content and production under one roof: everything a brand needs to show up with intent.')}
+  ${svc('01',120,390,'Social Media Strategy','Insight-led strategy built around your brand and audience: content pillars, platform direction and a calendar that creates structure, consistency and long-term growth.')}
   ${svc('02',690,390,'Content Creation','From static posts to reels, every piece is crafted to reflect your brand voice while capturing attention in a crowded digital space.')}
-  ${svc('03',1260,390,'Copywriting &amp; Storytelling','Hooks, captions and scripts that translate your brand into stories people actually want to engage with — natural, relevant and memorable.')}
-  ${svc('04',120,690,'Reel Production &amp; Video','From ideation to execution, short-form video designed to perform. Storytelling, trends and structure — shot and edited in-house.')}
+  ${svc('03',1260,390,'Copywriting &amp; Storytelling','Hooks, captions and scripts that translate your brand into stories people actually want to engage with, natural, relevant and memorable.')}
+  ${svc('04',120,690,'Reel Production &amp; Video','From ideation to execution, short-form video designed to perform. Storytelling, trends and structure, shot and edited in-house.')}
   ${svc('05',690,690,'Visual Direction &amp; Brand Consistency','Colour tones to layouts: a refined, recognisable visual identity that stays cohesive across every platform.')}
   ${svc('06',1260,690,'Performance Analysis','We track, analyse and refine content on real data so reach, engagement and overall performance keep improving over time.')}
 `));
 
-/* 5 — PROCESS */
+/* 5, PROCESS */
 const node = (x,y,label,sub,n,up) => `<div class="abs" style="left:${x-170}px;top:${up? y-206 : y+30}px;width:340px;text-align:center"><div class="scr" style="font-size:28px;opacity:.6">0${n}</div><div class="scr" style="font-size:74px">${label}</div><div style="font:400 26px/1.25 var(--body);margin-top:8px">${sub}</div></div>`;
 const WP = [[90,850],[190,810],[610,640],[1000,810],[1370,640],[1760,790],[1850,760]];
 let wd = `M${WP[0][0]} ${WP[0][1]}`; for(let i=1;i<WP.length;i++){ const a=WP[i-1], b=WP[i], dx=(b[0]-a[0])*0.5; wd += ` C${a[0]+dx} ${a[1]},${b[0]-dx} ${b[1]},${b[0]} ${b[1]}`; }
 deck.push(pg(`
-  ${bracket(70,300,'How','we work','Five steps, one rhythm — from first idea to the people who finally see it.')}
+  ${bracket(70,300,'How','we work','Five steps, one rhythm, from first idea to the people who finally see it.')}
   <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080"><path class="wavepath" d="${wd}" fill="none" stroke="#C8102E" stroke-width="5" stroke-dasharray="22 16" stroke-linecap="round"/>
     ${WP.slice(1,6).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="#C8102E"/>`).join('')}</svg>
   ${node(190,810,'Strategy','Research, goals, content pillars',1,false)}
@@ -473,7 +479,7 @@ const heroPages = (b, k) => {
 };
 const heroSet = k => heroPages(BRANDS[k],k).forEach(p=>deck.push(p));
 
-/* IVORY BY DIPIKA — case study (2 pages) */
+/* IVORY BY DIPIKA, case study (2 pages) */
 const ivoryPages = () => {
 deck.push(pg(`
   <div class="abs" style="left:0;top:0;width:620px;height:1080px;overflow:hidden">${media('v029_b')}</div>
@@ -490,9 +496,9 @@ deck.push(pg(`
     </div>
     <div style="margin-top:6px"><span style="font:500 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--red)">Role</span><br><span style="font:400 29px var(--body)">Social Media Management</span></div>
     <div style="font:400 29px/1.34 var(--body);margin-top:30px;max-width:960px">
-      <p style="margin:0 0 16px">Alongside managing the label’s Instagram, our team works behind the scenes on <span class="red">Ivory by Dipika’s</span> fashion shoots — contributing to styling and execution on set.</p>
+      <p style="margin:0 0 16px">Alongside managing the label’s Instagram, our team works behind the scenes on <span class="red">Ivory by Dipika’s</span> fashion shoots, contributing to styling and execution on set.</p>
       <p style="margin:0 0 16px">The role covers assisting with styling, coordinating looks and supporting the creative team throughout the shoot. Being on the production side of a fashion brand sharpens how we approach visual storytelling, composition and the detail it takes to bring a creative concept to life.</p>
-      <p style="margin:0">That experience carries into every piece of content we make — especially aesthetics, styling and visual direction.</p></div>
+      <p style="margin:0">That experience carries into every piece of content we make, especially aesthetics, styling and visual direction.</p></div>
   </div>`,'heroin'));
 deck.push(pg(`
   ${bracket(70,300,'Styling','& Creative Assistance','Styling  •  Look Coordination  •  Shoot Support')}
@@ -515,24 +521,164 @@ const morePage = left => deck.push(pg(`
   <div class="abs" style="left:1010px;top:80px;width:820px">
    <div class="cap" style="font-size:68px;height:84px">AND MORE</div>
    <div class="scr" style="font-size:60px;margin-top:2px;color:var(--ink)">across categories</div>
-   <div style="font:400 28px/1.32 var(--body);margin-top:20px;max-width:760px">Real estate and beyond — every brand gets its own voice, shot and designed to match.</div>
+   <div style="font:400 28px/1.32 var(--body);margin-top:20px;max-width:760px">Real estate and beyond: every brand gets its own voice, shot and designed to match.</div>
    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;margin-top:40px">
      ${[['Golden Era Homes','Premium real estate'],['Bayleaf Realty','Real estate development'],['Your brand','Let’s tell the next story']].map(c=>`<div style="border-top:2px solid var(--red);padding-top:12px"><div class="cap" style="font-size:34px">${c[0]}</div><div style="font:400 24px var(--body);margin-top:6px;color:var(--mute)">${c[1]}</div></div>`).join('')}
    </div></div>
 `));
 
+/* FIDATO LIGHTINGS, reels, education carousel, product series (3 pages) */
+const fimg = (n,extra='') => `<div class="ph" style="width:300px;height:375px;border-radius:10px;box-shadow:0 16px 30px rgba(40,20,20,.28);${extra}"><img src="img/${n}.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>`;
+const fgrid = (cells, labels) => cells.map((c,i)=>{ const x=558+(i%4)*324, y=150+Math.floor(i/4)*399;
+  return `<div class="abs" style="left:${x}px;top:${y}px">${c}</div>`; }).join('') + (labels||'');
+const fidatoPages = () => {
+  const reels = [['v101_a','Beam angle guide','Explainer reel',-2,0],['v102_a','Showroom walk-through','Hinglish reel',2,80],['v103_a','Defined by form','Product detail film',-2,0],['v104_a','The details','Showroom reel',2,80]];
+  deck.push(pg(`
+    <div class="abs" style="left:90px;top:92px;width:700px">
+      <img src="logos/fidato.png" alt="Fidato" style="height:66px;display:block">
+      <div style="margin-top:34px">${pills(['REELS','PRODUCT FILM','EDUCATION'])}</div>
+      <div class="cap" style="font-size:104px;margin-top:30px">FIDATO<br>LIGHTINGS</div>
+      <div class="scr" style="font-size:80px;margin-top:6px;color:var(--ink)">architecture in light</div>
+      <div style="font:400 29px/1.34 var(--body);margin-top:26px;max-width:660px">
+        <p style="margin:0 0 16px">High-end lighting for homes, retail and hospitality: spot &amp; track, magnetic, linear and COB. We turn a technical product range into content designers and homeowners actually want to watch.</p>
+        <p style="margin:0">The mix: beam-angle explainers, showroom walk-throughs, product-detail films and design-led carousels.</p></div>
+      <div style="margin-top:26px;font:500 22px var(--body);letter-spacing:.14em;color:var(--red)">@FIDATOLIGHTINGS &nbsp;·&nbsp; INSTAGRAM</div>
+    </div>
+    ${reels.map((r,i)=>`<div class="abs" style="left:${850+i*252}px;top:${195+r[4]}px;width:232px">
+      <div class="dframe" style="position:relative;width:232px;height:424px;transform:rotate(${r[3]}deg)">${media(r[0])}</div>
+      <div class="scr" style="font-size:46px;margin-top:26px;color:var(--ink);white-space:nowrap">${r[1]}</div>
+      <div style="font:400 23px var(--body);color:var(--mute);margin-top:4px">${r[2]}</div></div>`).join('')}
+  `,'heroin'));
+  /* education carousel: cover + 6 slides */
+  deck.push(pg(`
+    <div class="abs" style="left:90px;top:128px;width:440px">
+      <div style="font:500 20px var(--body);letter-spacing:.3em;text-transform:uppercase;color:var(--red)">Education carousel</div>
+      <div class="cap" style="font-size:68px;margin-top:20px">6 things to consider</div>
+      <div class="scr" style="font-size:76px;margin-top:10px;color:var(--ink)">before lighting your space</div>
+      <div style="font:400 27px/1.34 var(--body);margin-top:26px">A seven-slide guide that earns saves: purpose, foundation, focus, comfort, architecture and planning: each slide pairs real interiors with one clear idea.</div>
+      <div style="margin-top:26px">${pills(['CAROUSEL','EDUCATION'])}</div>
+    </div>
+    ${fgrid([...['fe_0','fe_1','fe_2','fe_3','fe_4','fe_5','fe_6'].map(n=>fimg(n)),
+      `<div style="width:300px;height:375px;border-radius:10px;background:var(--red);color:#FBEAE0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:0 16px 30px rgba(40,20,20,.28)"><div class="scr" style="color:#fff;font-size:92px">swipe</div><div style="font:500 20px var(--body);letter-spacing:.22em;margin-top:6px">7 SLIDES · ONE IDEA</div><div style="font:700 64px var(--sans);margin-top:14px">→</div></div>`])}
+  `));
+  /* product series: hero shot + story card per fixture */
+  const prods = [['fp1','FDT-1260','Recessed spot'],['fp2','FDT-1134','Downlight'],['fp3','FDT-1390','Magnetic linear'],['fp4','FDT-1127','Multi-LED']];
+  deck.push(pg(`
+    <div class="abs" style="left:90px;top:128px;width:440px">
+      <div style="font:500 20px var(--body);letter-spacing:.3em;text-transform:uppercase;color:var(--red)">Product series</div>
+      <div class="cap" style="font-size:68px;margin-top:20px">Product stories</div>
+      <div class="scr" style="font-size:76px;margin-top:10px;color:var(--ink)">one fixture, one idea</div>
+      <div style="font:400 27px/1.34 var(--body);margin-top:26px">Every fixture gets a hero shot on stone and a story card: what it does and where it belongs. One black-and-green system, built to scale across a whole range.</div>
+      <div style="margin-top:26px">${pills(['PRODUCT','CAROUSEL'])}</div>
+    </div>
+    ${fgrid([...prods.map(p=>fimg(p[0]+'_a')), ...prods.map(p=>fimg(p[0]+'_b'))],
+      prods.map((p,i)=>`<div class="abs" style="left:${558+i*324}px;top:938px;width:300px"><span class="cap" style="font-size:30px">${p[1]}</span><span style="font:400 23px var(--body);color:var(--mute)"> · ${p[2]}</span></div>`).join(''))}
+  `));
+};
+
+/* RESTAURANTS & CAFES: two brand-pair pages + a production / management page */
+const REST = {
+  kliya:  {name:'KLIYA', sub:'menu storytelling', d:'Menu-led reels for a café kitchen: pizzas, nachos, melts and desserts shot close, and signed off with a bold orange brand moment.', tags:['REELS','MENU SHOOTS'], ids:['v105_a','v106_a','kliya_card']},
+  cafezza:{name:'CAFEZZA', sub:'coffee & desserts', d:'Relatable hooks like “Bad day?” and “Falling in love?” turn every dessert on the table into a mood, signed off with “Be caffeinated”.', tags:['REELS','DESSERT STORIES'], ids:['v107_a','cafezza_card']},
+  nook:   {name:'NOOK CAFE', sub:'cafe discovery', d:'A creator-led walk from the street to the first sip, made to be saved and shared by people hunting for their next hangout.', tags:['CREATOR REEL','CAFE DISCOVERY'], ids:['v110_a','nk_b']},
+  makeba: {name:'THE HOUSE OF MAKEBA', sub:'the monsoon edit', d:'A seasonal menu launch told dish by dish, from sweet potato hummus and garlic edamame shorba to jamun sangria and a tropical yuzu fizz.', tags:['MENU LAUNCH','FOOD FILMS'], ids:['v111_a','v112_a','makeba_card']}
+};
+const rhalf = (c, x) => { const n=c.ids.length, w = n==3 ? 258 : 330;
+  return `<div class="abs" style="left:${x}px;top:80px;width:820px">
+   <div class="cap" style="font-size:${c.name.length>16?54:68}px;height:84px;white-space:nowrap">${c.name}</div>
+   <div class="scr" style="font-size:60px;margin-top:2px;color:var(--ink)">${c.sub}</div>
+   <div style="font:400 26px/1.3 var(--body);margin-top:14px;max-width:760px;min-height:100px">${c.d}</div>
+   <div style="margin-top:16px">${pills(c.tags)}</div>
+   <div style="display:flex;gap:22px;margin-top:28px">${c.ids.map((id,i)=>post(id,w,450,n==3&&i==1?'margin-top:34px':'')).join('')}</div></div>`; };
+const rduo = (a,b) => deck.push(pg(`${rhalf(a,90)}<div class="abs" style="left:959px;top:110px;bottom:110px;border-left:2px dotted rgba(200,16,46,.55)"></div>${rhalf(b,1010)}`));
+const restaurantPages = () => {
+  rduo(REST.kliya, REST.cafezza);
+  rduo(REST.nook, REST.makeba);
+  deck.push(pg(`
+    <div class="abs" style="left:90px;top:110px;width:780px">
+      <div style="font:500 20px var(--body);letter-spacing:.3em;text-transform:uppercase;color:var(--red)">Restaurants &amp; cafes</div>
+      <div class="cap" style="font-size:98px;margin-top:22px">SHOOT<br>PRODUCTION</div>
+      <div class="scr" style="font-size:80px;margin-top:6px;color:var(--ink)">+ social media management</div>
+      <div style="font:400 29px/1.34 var(--body);margin-top:26px;max-width:700px">For every account on these pages we plan, shoot and run the content end to end, so the food, the room and the people behind the counter show up the way they feel in person.</div>
+      <ul class="dots" style="margin-top:22px">
+        <li>Menu and dish shoots, from hero plates to pours and pulls</li>
+        <li>Ambience and interior coverage that sells the visit</li>
+        <li>Reels, stories and static posts on a monthly calendar</li>
+        <li>Creator visits, staff-led skits and community moments</li>
+        <li>Posting, captions and day-to-day account management</li></ul>
+    </div>
+    <div class="abs" style="left:930px;top:150px;width:340px">
+      <div class="dframe" style="position:relative;width:340px;height:604px;transform:rotate(-2deg)">${media('v108_a')}</div>
+      <div class="scr" style="font-size:46px;margin-top:26px;color:var(--ink);white-space:nowrap">Staff-led skit</div>
+      <div style="font:400 23px var(--body);color:var(--mute);margin-top:4px">Dining-room storytelling</div></div>
+    <div class="abs" style="left:1330px;top:320px;width:500px">
+      <div class="dframe" style="position:relative;width:500px;height:384px;transform:rotate(2deg)">${media('v109_a')}</div>
+      <div class="scr" style="font-size:46px;margin-top:26px;color:var(--ink);white-space:nowrap">Apple crumble pie</div>
+      <div style="font:400 23px var(--body);color:var(--mute);margin-top:4px">Dessert film</div></div>
+  `,'heroin'));
+};
+
+/* SOLAR & ENERGY: Zodiac Energy Limited (reels + posts) and GB Solar (three post sets), 5 pages */
+const sImg = (n, w, h) => `<div class="ph" style="width:${w}px;height:${h}px;border-radius:10px;box-shadow:0 16px 30px rgba(40,20,20,.28)"><img src="img/${n}.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>`;
+const sHead = (label, capTxt, scrTxt, desc, tags) => `<div class="abs" style="left:90px;top:96px;width:1100px">
+    <div style="font:500 20px var(--body);letter-spacing:.3em;text-transform:uppercase;color:var(--red)">${label}</div>
+    <div class="cap" style="font-size:76px;margin-top:16px;white-space:nowrap">${capTxt}</div>
+    <div class="scr" style="font-size:66px;margin-top:6px;color:var(--ink)">${scrTxt}</div>
+    <div style="font:400 27px/1.34 var(--body);margin-top:16px;max-width:900px">${desc}</div>
+    <div style="margin-top:18px">${pills(tags)}</div></div>`;
+const sStrip = (items) => items.map((it,i)=>`<div class="abs" style="left:${90+i*352}px;top:500px;width:330px">${sImg(it[0],330,412)}
+    <div style="font:500 20px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-top:16px">${String(i+1).padStart(2,'0')}</div>
+    <div style="font:400 25px/1.2 var(--body);color:var(--ink);margin-top:2px">${it[1]}</div></div>`).join('');
+const solarPages = () => {
+  const reels = [['v113_a','Team & trust','Interview reel'],['v114_a','Step by step','Explainer, survey to subsidy'],['v115_a','Leadership','35 years of support'],['v116_a','Expo day','Trade-show coverage']];
+  deck.push(pg(`
+    <div class="abs" style="left:90px;top:92px;width:720px">
+      <img src="logos/zodiac.png" alt="Zodiac Energy Limited" style="height:74px;display:block">
+      <div style="margin-top:30px">${pills(['REELS','TEAM STORIES','EXPLAINERS'])}</div>
+      <div class="cap" style="font-size:86px;margin-top:28px">ZODIAC<br>ENERGY LIMITED</div>
+      <div class="scr" style="font-size:64px;margin-top:8px;color:var(--ink)">building gujarat’s solar</div>
+      <div style="font:400 29px/1.34 var(--body);margin-top:24px;max-width:680px">
+        <p style="margin:0 0 16px">An energy company with more than three decades in Gujarat’s story and a growing solar business. We turn people, process and projects into content people trust.</p>
+        <p style="margin:0">The mix: leadership interviews, step-by-step explainers, trade-show coverage and data-led posts.</p></div>
+    </div>
+    ${reels.map((r,i)=>`<div class="abs" style="left:${850+i*252}px;top:${195+(i%2)*80}px;width:232px">
+      <div class="dframe" style="position:relative;width:232px;height:424px;transform:rotate(${i%2?2:-2}deg)">${media(r[0])}</div>
+      <div class="scr" style="font-size:46px;margin-top:26px;color:var(--ink);white-space:nowrap">${r[1]}</div>
+      <div style="font:400 23px/1.25 var(--body);color:var(--mute);margin-top:4px">${r[2]}</div></div>`).join('')}
+  `,'heroin'));
+  deck.push(pg(`
+    ${sHead('Zodiac Energy Limited · graphic design','CAMPAIGN & DATA POSTS','one message per post','Bold, photo-led posts for festive moments, offers and the numbers behind Gujarat’s solar story, each with one idea and one clear takeaway.',['POSTS','CAMPAIGNS','DATA STORIES'])}
+    ${sStrip([['zp_1','Bill-free message'],['zp_2','Energy independence'],['zp_3','30% offer'],['zp_4','Solar share data'],['zp_5','Growth data']])}
+  `));
+  deck.push(pg(`
+    ${sHead('GB Solar · social media management','SOLAR, EXPLAINED','for business and home','Education-first content for a solar EPC: product explainers, buying guides and honest talk about modules, warranties and reliability, in one consistent blue-and-green system.',['POSTS','PRODUCT','EDUCATION'])}
+    ${sStrip([['gp_1','EPC solutions'],['gp_5','Before going solar'],['gp_2','Module features'],['gp_3','N-type TOPCON'],['gp_4','Reliability']])}
+  `));
+  deck.push(pg(`
+    ${sHead('GB Solar · carousel','DEMAND CHARGES','explained in five slides','Why the highest draw matters more than the units you consume, shown with a simple two-factory example and a clear takeaway.',['CAROUSEL','EDUCATION'])}
+    ${sStrip([['dc_0','Cover'],['dc_1','What are demand charges?'],['dc_2','Why it matters'],['dc_3','A worked example'],['dc_4','The takeaway']])}
+  `));
+  deck.push(pg(`
+    ${sHead('GB Solar · carousel','4 THINGS THEY WON’T TELL YOU','about going solar','Batteries, inverters, financing and bird-proofing: the honest details that make a customer trust the installer who says them first.',['CAROUSEL','EDUCATION'])}
+    ${sStrip([['gi_0','Cover'],['gi_1','Batteries wear out'],['gi_2','Inverters have a lifespan'],['gi_3','Financing helps'],['gi_4','Birds and panels']])}
+  `));
+};
+
 /* ---------- WORK, SEQUENCED BY CATEGORY ---------- */
 const CATS = [
- {n:'01', a:'Beauty', b:'& Skincare', d:'Skincare, clinics and aesthetics — content that builds trust before the first purchase or appointment.', brands:['YBP Skin','ILEM Japan','Bask in Nature','Ariso','FILLR'], ids:['v035_a','v005_a','v047_a']},
- {n:'02', a:'Fashion', b:'& Lifestyle', d:'Fashion, body art, home décor and music — brands with a point of view that people want to be part of.', brands:['Ivory by Dipika','Skinbuzz','Aloraa','BMusician'], ids:['v029_b','v050_b','v063_a']},
- {n:'03', a:'Retail', b:'& Food', d:'Toys, snacks and energy — playful, shareable content that moves product off the shelf.', brands:['Toys“R”Us ME','Nutraj India','7 Hour Energy'], ids:['v057_a','v056_a','v054_b']},
- {n:'04', a:'Services', b:'& More', d:'Dental care, real estate and growing brands — trust-led content for businesses people choose with care.', brands:['Dr. Sownya’s Dental Care','Golden Era Homes','Bayleaf Realty'], ids:['v017_a','v018_a','v019_b']}
+ {n:'01', a:'Beauty', b:'& Skincare', d:'Skincare, clinics and aesthetics: content that builds trust before the first purchase or appointment.', brands:['YBP Skin','ILEM Japan','Bask in Nature','Ariso','FILLR'], ids:['v035_a','v005_a','v047_a']},
+ {n:'02', a:'Fashion', b:'& Lifestyle', d:'Fashion, body art, home décor and music: brands with a point of view that people want to be part of.', brands:['Ivory by Dipika','Skinbuzz','Aloraa','BMusician'], ids:['v029_b','v050_b','v063_a']},
+ {n:'03', a:'Restaurants', b:'& Cafes', d:'Shoot production and social media management for restaurants and cafes: food, rooms and people filmed to make you hungry.', brands:['Kliya','Cafezza','Nook Cafe','The House of Makeba'], ids:['v105_a','v111_a','v110_a']},
+ {n:'04', a:'Retail', b:'& Food', d:'Toys, snacks and energy: playful, shareable content that moves product off the shelf.', brands:['Toys“R”Us ME','Nutraj India','7 Hour Energy'], ids:['v057_a','v056_a','v054_b']},
+ {n:'05', a:'Lighting', b:'& Interiors', d:'Architectural lighting for homes, retail and hospitality: product stories and design education that specifiers actually save.', brands:['Fidato Lightings','Track','Magnetic','Linear','COB'], ids:['v101_a','v102_a','v103_a']},
+ {n:'06', a:'Solar', b:'& Energy', d:'Solar and energy brands that earn trust before they ask for it: interviews, explainers and data-led posts that make the technical side easy to follow.', brands:['Zodiac Energy Limited','GB Solar'], ids:['v113_a','v114_a','v116_a']},
+ {n:'07', a:'Services', b:'& More', d:'Dental care, real estate and growing brands: trust-led content for businesses people choose with care.', brands:['Dr. Sownya’s Dental Care','Golden Era Homes','Bayleaf Realty'], ids:['v017_a','v018_a','v019_b']}
 ];
 const rail = i => `<div class="rail">${CATS.map((c,j)=>`<span class="${j==i?'on':''}">${c.n}</span>`).join('')}</div>`;
 const divider = i => { const c = CATS[i]; return pg(`
-  <div class="abs" style="left:100px;top:96px;font:500 20px var(--body);letter-spacing:.34em;text-transform:uppercase;color:var(--red)">Category ${c.n} <span style="opacity:.5">/ 04</span></div>
+  <div class="abs" style="left:100px;top:96px;font:500 20px var(--body);letter-spacing:.34em;text-transform:uppercase;color:var(--red)">Category ${c.n} <span style="opacity:.5">/ ${String(CATS.length).padStart(2,'0')}</span></div>
   ${rail(i)}
-  <div class="abs" style="left:70px;top:170px;font:400 380px/1 var(--hero);color:var(--red);white-space:nowrap">${c.a}</div>
+  <div class="abs" style="left:70px;top:${c.a.length>9?215:170}px;font:400 ${c.a.length>9?290:380}px/1 var(--hero);color:var(--red);white-space:nowrap">${c.a}</div>
   <div class="abs" style="left:100px;top:590px;font:500 84px/1 var(--serif);text-transform:uppercase;color:var(--ink);white-space:nowrap">${c.b}</div>
   <div class="abs" style="left:100px;top:710px;width:780px;font:400 30px/1.36 var(--body)">${c.d}</div>
   <div class="abs" style="left:100px;top:880px;width:860px;display:flex;flex-wrap:wrap;gap:12px">${c.brands.map(b=>`<span class="pill">${b}</span>`).join('')}</div>
@@ -546,8 +692,11 @@ const sect = (i, fn) => { const s = deck.length; deck.push(divider(i)); fn();
 
 sect(0, ()=>{ heroSet('ybp'); duo(DUO[0][0],DUO[0][1]); duo(DUO[1][0],DUO[1][1]); });
 sect(1, ()=>{ ivoryPages(); heroSet('skin'); duo(DUO[3][0],DUO[2][1]); });
-sect(2, ()=>{ heroSet('tru'); duo(DUO[3][1],SEVEN); });
-sect(3, ()=>{ morePage(DUO[2][0]); });
+sect(2, ()=>{ restaurantPages(); });
+sect(3, ()=>{ heroSet('tru'); duo(DUO[3][1],SEVEN); });
+sect(4, ()=>{ fidatoPages(); });
+sect(5, ()=>{ solarPages(); });
+sect(6, ()=>{ morePage(DUO[2][0]); });
 
 /* SOCIAL MEDIA POSTS COLLAGE */
 deck.push(pg(`
@@ -556,19 +705,26 @@ deck.push(pg(`
     ${['v003_a','v009_b','v027_b','v013_b','v021_b','v030_b','v056_a','v052_b','v058_b','v033_b','v047_b','v005_b'].map((id,i)=>post(id,255,318,i%2?'margin-top:20px':'')).join('')}
   </div>`));
 
-/* SHOWREEL — full-bleed vertical clips */
+/* GRAPHIC DESIGN WALL: solar & energy posts */
+deck.push(pg(`
+  <div class="abs" style="left:90px;top:54px;display:flex;align-items:baseline;gap:22px"><span class="scr" style="font-size:88px">Solar &amp; Energy</span><span style="font:400 56px var(--serif);color:var(--red)">Graphic Design</span></div>
+  <div class="abs" style="left:90px;top:190px;display:grid;grid-template-columns:repeat(8,200px);gap:26px 18px">
+    ${['zp_1','zp_2','zp_3','zp_4','zp_5','dc_0','gp_2','gp_1','gi_0','gi_1','gi_2','gi_3','gi_4','gp_3','gp_4','gp_5'].map((id,i)=>post(id,200,250,i%2?'margin-top:18px':'')).join('')}
+  </div>`));
+
+/* SHOWREEL, full-bleed vertical clips */
 pageNo++;
 deck.push(`<section class="page" data-n="${String(pageNo).padStart(2,'0')}" style="background:#111">
   ${['v035_a','v050_b','v057_b','v021_a','v047_a','v027_a'].map((id,i)=>`<div class="abs" style="left:${i*320}px;top:0;width:320px;height:1080px;overflow:hidden">${media(id)}</div>`).join('')}
   <div class="abs" style="inset:0;background:linear-gradient(#0000 40%,#000b 100%)"></div>
   <div class="abs" style="left:90px;bottom:120px;font:400 230px/1 var(--hero);color:#F7EFE2;text-shadow:0 6px 40px rgba(0,0,0,.45)">Showreel</div>
-  <div class="abs" style="left:100px;bottom:66px;font:500 22px var(--body);letter-spacing:.34em;text-transform:uppercase;color:#F7EFE2">Selected reels · 2025 — 2026</div>
+  <div class="abs" style="left:100px;bottom:66px;font:500 22px var(--body);letter-spacing:.34em;text-transform:uppercase;color:#F7EFE2">Selected reels · 2025, 2026</div>
   <div class="abs" style="right:90px;bottom:66px;display:flex;align-items:center;gap:14px;color:#F7EFE2;font:700 18px var(--sans);letter-spacing:.3em">${owl('','width:26px;height:38px','cream')}VELOVA MEDIA</div>
 </section>`);
 
 /* MOTION SECTION */
 deck.push(pg(`
-  ${bracket(70,330,'Motion','Design','Short-form video, kinetic type and reel storytelling — built to stop the scroll and hold it.')}
+  ${bracket(70,330,'Motion','Design','Short-form video, kinetic type and reel storytelling, built to stop the scroll and hold it.')}
   ${['v035_a','v050_b','v057_b','v021_a','v030_a','v047_a','v027_a'].map((id,i)=>`<div class="abs" style="left:${96+i*252}px;top:${470+(i%2)*40}px;width:222px"><div class="ph" style="height:394px;border-radius:16px;box-shadow:0 18px 34px rgba(50,25,20,.25)">${media(id)}</div>
     <div style="margin-top:12px;font:500 17px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block"></span>${['YBP Skin','Skinbuzz','Toys“R”Us','BMusician','ILEM Japan','Ariso','Ivory'][i]}</div></div>`).join('')}
 `));
@@ -576,7 +732,7 @@ deck.push(pg(`
 const kinPanel = (x,y,w,h,bg,inner) => `<div class="kin" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${bg};border-radius:6px">${inner}</div>`;
 deck.push(pg(`
   <div class="abs" style="left:90px;top:54px;display:flex;align-items:baseline;gap:22px"><span class="scr" style="font-size:88px">Kinetic</span><span style="font:400 56px var(--serif);color:var(--red)">Type &amp; Titles</span></div>
-  <div class="abs" style="right:90px;top:84px;font:400 27px var(--body);color:var(--mute);max-width:640px;text-align:right">Motion titles and typographic loops for reels, intros and campaign openers — animated in the interactive version.</div>
+  <div class="abs" style="right:90px;top:84px;font:400 27px var(--body);color:var(--mute);max-width:640px;text-align:right">Motion titles and typographic loops for reels, intros and campaign openers, animated in the interactive version.</div>
   ${kinPanel(90,196,860,380,'#C8102E',`
     <div class="w sl1" style="left:46px;top:30px;font:800 118px/0.92 var(--sans);letter-spacing:-.05em;color:#F7EFE2;white-space:normal;width:760px">WHERE<br>BRAND</div>
     <div class="w sl2" style="left:46px;top:236px;font:400 118px/0.9 var(--hero);color:#FFE7D8">starts to shine</div>
@@ -600,13 +756,13 @@ deck.push(pg(`
 /* WHY VELOVA */
 const why = (x,y,t,p) => `<div class="abs" style="left:${x}px;top:${y}px;width:520px"><div class="scr" style="font-size:66px">${t}</div><div style="font:400 26px/1.32 var(--body);margin-top:10px">${p}</div></div>`;
 deck.push(pg(`
-  ${bracket(70,300,'Why','Velova','We don’t just create content — we build direction, consistency and impact.')}
-  ${why(130,420,'Strategy first','Every decision is backed by intent. From content pillars to campaign ideas, your social media is aligned with your brand goals — never random.')}
-  ${why(700,420,'Stories that connect','We translate your brand into stories people actually want to engage with — natural, relevant and memorable, never forced.')}
+  ${bracket(70,300,'Why','Velova','We don’t just create content; we build direction, consistency and impact.')}
+  ${why(130,420,'Strategy first','Every decision is backed by intent. From content pillars to campaign ideas, your social media is aligned with your brand goals, never random.')}
+  ${why(700,420,'Stories that connect','We translate your brand into stories people actually want to engage with, natural, relevant and memorable, never forced.')}
   ${why(1270,420,'End-to-end','From ideation to execution we handle copy, visuals, reels and performance tracking, so your brand shows up seamlessly.')}
-  ${why(130,730,'Consistency','A cohesive visual and content identity — because real growth comes from showing up consistently, not occasionally.')}
+  ${why(130,730,'Consistency','A cohesive visual and content identity, because real growth comes from showing up consistently, not occasionally.')}
   ${why(700,730,'Data-led','We track what works and refine continuously. Every post is a chance to learn, improve and scale your results.')}
-  ${why(1270,730,'Creative that performs','We balance aesthetics with performance, so your content doesn’t just look good — it drives engagement and growth.')}
+  ${why(1270,730,'Creative that performs','We balance aesthetics with performance, so your content doesn’t just look good; it drives engagement and growth.')}
 `));
 
 /* BRAND IDENTITY */
@@ -616,7 +772,7 @@ deck.push(pg(`
   <div class="abs" style="left:150px;top:210px">${owl('','width:340px;height:526px')}</div>
   <div class="abs" style="left:96px;top:790px;font:700 24px var(--sans);letter-spacing:.34em;color:var(--ink)">VELOVA MEDIA</div>
   <div class="abs" style="left:96px;top:832px;font:500 19px var(--body);letter-spacing:.24em;color:var(--mute)">WHERE BRAND STARTS TO SHINE</div>
-  <div class="abs" style="left:96px;top:884px;width:520px;font:400 25px/1.3 var(--body)">An owl that holds a pencil — watchful, wise and creative. Strategy and storytelling in a single mark.</div>
+  <div class="abs" style="left:96px;top:884px;width:520px;font:400 25px/1.3 var(--body)">An owl that holds a pencil, watchful, wise and creative. Strategy and storytelling in a single mark.</div>
 
   <div class="abs scr" style="left:720px;top:70px;font-size:88px">Font <span style="font-family:var(--serif);font-size:64px">Family</span></div>
   <div class="abs" style="left:720px;top:200px;width:560px;height:520px">
@@ -631,7 +787,7 @@ deck.push(pg(`
   <div class="abs" style="left:1540px;top:182px;width:330px;font:500 22px var(--serif);color:var(--red)">Palette</div>
   <div class="abs" style="left:1540px;top:226px;width:340px;height:430px;display:flex">${swatch('#2E2E2E','#2E2E2E')}${swatch('#8C8A6D','#8C8A6D')}${swatch('#B8B690','#B8B690','#333')}${swatch('#D6C8B6','#D6C8B6','#333')}${swatch('#D9DADB','#D9DADB','#333')}</div>
   <div class="abs" style="left:1540px;top:670px;width:340px;height:70px;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font:500 21px var(--body);letter-spacing:.14em">PORTFOLIO ACCENT · #C8102E</div>
-  <div class="abs" style="left:1540px;top:770px;width:340px;font:400 25px/1.35 var(--body)">Charcoal, olive and sage with soft nude neutrals — warmed with a single red accent for this portfolio.</div>
+  <div class="abs" style="left:1540px;top:770px;width:340px;font:400 25px/1.35 var(--body)">Charcoal, olive and sage with soft nude neutrals, warmed with a single red accent for this portfolio.</div>
 `));
 
 /* CONTACT */
@@ -644,7 +800,7 @@ deck.push(`<section class="page redpage" data-n="${String(pageNo).padStart(2,'0'
   <div class="abs" style="left:350px;top:132px;font:400 128px var(--serif);color:var(--ink);letter-spacing:-.02em">Get in <span class="scr" style="font-size:150px">touch</span></div>
   <div class="abs" style="left:350px;top:330px;width:620px;font:400 33px/1.36 var(--body)">Looking for someone who can bring <span class="red">strategy</span>, <span class="red">storytelling</span> and a soft, aesthetic touch to your brand’s social presence?<br><br><span style="font-size:29px">Let’s build something that gets felt, remembered and trusted.</span></div>
   <div class="abs" style="left:350px;top:750px;width:900px;border-top:2px solid rgba(200,16,46,.55);padding-top:26px;font:500 36px/1.5 var(--body)">
-    <div>+91 63549 49658</div><div>www.velovamedia.com</div><div>info@velovamedia.com</div></div>
+    <div>+91 63549 89658</div><div>www.velovamedia.com</div><div>info@velovamedia.com</div></div>
   <div class="abs" style="left:1010px;top:300px;color:var(--red)">${owl('','width:200px;height:290px')}</div>
   <div class="abs" style="left:1010px;top:624px;font:700 18px var(--sans);letter-spacing:.3em;color:var(--ink)">VELOVA MEDIA</div>
   <div class="abs" style="left:1010px;top:660px;font:500 16px var(--body);letter-spacing:.14em;color:var(--mute)">WHERE BRAND STARTS TO SHINE</div>
@@ -667,8 +823,6 @@ if(LIVE){
   const fit = () => document.documentElement.style.setProperty('--z', Math.min(1, (innerWidth-24)/1920));
   fit(); addEventListener('resize', fit);
   const pages = [...document.querySelectorAll('.page')];
-  /* wrap every slide: .pw reserves the scaled size in the page flow, .ps applies the scale */
-  const wraps = pages.map(p=>{ const w=document.createElement('div'), s=document.createElement('div'); w.className='pw'; s.className='ps'; p.replaceWith(w); w.append(s); s.append(p); return w; });
   /* tag each top-level element for a staggered slide-in (from the side it sits on) */
   pages.forEach(p=>{ let i=0; [...p.children].forEach(el=>{
     if(/\b(sl|su)[123]\b|\b(bob|spin|pulse|blurcyc|mq|wr|kin)\b/.test(el.className)) return;
@@ -683,14 +837,14 @@ if(LIVE){
     }), {threshold:[0,.35]});
     pages.forEach(p=>io.observe(p));
     document.documentElement.style.scrollSnapType='y proximity';
-    wraps.forEach(w=>w.style.scrollSnapAlign='center');
+    pages.forEach(p=>p.style.scrollSnapAlign='center');
     const bar=document.createElement('div'); bar.className='pbar';
     const hud=document.createElement('div'); hud.className='hud';
-    hud.innerHTML='<button aria-label="Previous slide">&#8593;</button><span><b>01</b> / '+String(pages.length).padStart(2,'0')+'</span><button aria-label="Next slide">&#8595;</button>';
+    hud.innerHTML='<button aria-label="Previous slide">&#8593;</button><span><b>01</b> / '+String(pages.length).padStart(2,'0')+'</span><button aria-label="Next slide">&#8595;</button><a class="pdfdl" href="Velova_Media_Portfolio.pdf" download title="Download the full PDF">PDF</a>';
     document.body.append(bar,hud);
     let cur=0;
     const upd=()=>{ const mid=innerHeight/2; let best=0,bd=1e9; pages.forEach((p,i)=>{ const r=p.getBoundingClientRect(), d=Math.abs(r.top+r.height/2-mid); if(d<bd){bd=d;best=i;} }); cur=best; hud.querySelector('b').textContent=String(best+1).padStart(2,'0'); bar.style.transform='scaleX('+((best+1)/pages.length)+')'; };
-    const to=i=>wraps[Math.max(0,Math.min(wraps.length-1,i))].scrollIntoView({behavior:'smooth',block:'center'});
+    const to=i=>pages[Math.max(0,Math.min(pages.length-1,i))].scrollIntoView({behavior:'smooth',block:'center'});
     hud.children[0].onclick=()=>to(cur-1); hud.children[2].onclick=()=>to(cur+1);
     addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true}); upd();
     addEventListener('keydown',e=>{ if(e.metaKey||e.ctrlKey||e.altKey) return; const k=e.key;
@@ -702,14 +856,23 @@ if(LIVE){
   const FL=['400 150px "Mrs Saint Delafield"','400 60px "Kolker Brush"','400 40px "Playfair Display"','italic 400 40px "Playfair Display"','500 40px "Playfair Display"','600 40px "Playfair Display"','400 30px "EB Garamond"','italic 400 30px "EB Garamond"','500 30px "EB Garamond"','700 20px Montserrat','800 20px Montserrat'];
   const reveal = () => { const h=document.documentElement; if(h.dataset.rv) return; h.dataset.rv=1; h.classList.add('fr'); setTimeout(startLive,150); };
   Promise.race([Promise.all(FL.map(f=>document.fonts.load(f,'portfolio Velova 0123'))).then(()=>document.fonts.ready), new Promise(r=>setTimeout(r,4000))]).then(reveal,reveal);
-  const vio = new IntersectionObserver(es => es.forEach(e => { const v=e.target; if(e.isIntersecting){ if(!v.src) v.src=v.dataset.src; v.play().catch(()=>{}); } else { v.pause(); } }), {threshold:.25, rootMargin:'200px'});
+  /* every reel loads a screen or two ahead and is already playing when its slide arrives */
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v=e.target;
+    if(e.isIntersecting){ v.dataset.vis=1; if(!v.src) v.src=v.dataset.src; v.play().catch(()=>{}); }
+    else { delete v.dataset.vis; v.pause(); } }), {threshold:0, rootMargin:'1100px 0px'});
   document.querySelectorAll('img[data-v]').forEach(img=>{
     const v=document.createElement('video');
-    v.className=img.className; v.muted=true; v.loop=true; v.playsInline=true; v.preload='none';
+    v.className=img.className; v.muted=true; v.defaultMuted=true; v.loop=true; v.autoplay=true; v.playsInline=true; v.preload='auto';
+    v.setAttribute('muted',''); v.setAttribute('playsinline','');
     v.poster=img.getAttribute('src'); v.dataset.src='video/'+img.dataset.v+'.mp4';
+    v.addEventListener('canplay',()=>{ if(v.dataset.vis && v.paused) v.play().catch(()=>{}); });
     v.addEventListener('error',()=>{ v.replaceWith(img); });
     img.replaceWith(v); vio.observe(v);
   });
+  /* self-heal: restart any visible reel that is paused or stalled (autoplay blocked, tab switch, slow load) */
+  const kick = () => document.querySelectorAll('video[data-vis]').forEach(v=>{ if(v.paused) v.play().catch(()=>{}); });
+  ['pointerdown','keydown','wheel','touchstart','scroll'].forEach(ev=>addEventListener(ev,kick,{passive:true}));
+  document.addEventListener('visibilitychange',kick); setInterval(kick,1500);
 }
 </script>
 </body>
