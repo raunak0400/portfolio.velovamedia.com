@@ -537,8 +537,11 @@ const CATS = [
 ];
 
 /* ================= RENDER ================= */
+/* logos that exist in /logos; anything else renders its typographic wordmark (add a PNG + its slug here to upgrade it) */
+const HAVE = new Set('aloraa,bayleaf,bmusician,cafezza,fidato,goldenera,gbsolar,ilem,instamart,ivory,kliya,leafhalo,makeba,noise,nutraj,tru,ybp,yoho,zodiac'.split(','));
 const wmk = (c) => {
   const slug = c[0];
+  if(!HAVE.has(slug)) return `<span class="fb" style="${c[2]}">${c[1]}</span>`;
   return `<img src="logos/${slug}.png" alt="${c[1].replace(/<[^>]+>/g,'')}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="fb" style="display:none;${c[2]}">${c[1]}</span>`;
 };
 const LG = [['Ad films & production','Production',['itronics','instamart','noise','leafhalo','yoho']],['Beauty & skincare','01',['ybp','ilem','bask','ariso','fillr']],['Fashion & lifestyle','02',['ivory','skinbuzz','aloraa','bmusician']],['Restaurants & cafes','03',['kliya','cafezza','nook','makeba']],['Retail & food','04',['tru','nutraj','7hour']],['Lighting & solar','05 · 06',['fidato','zodiac','gbsolar']],['Services & real estate','07',['sownya','goldenera','bayleaf']]];
@@ -554,7 +557,7 @@ $('#adgrid').innerHTML = AD_ORDER.map((k,i)=>{ const a = ADS[k];
   return `<article class="ad rv${a.ar<1?' port':''}" tabindex="0" role="button" aria-label="Play ${a.brand} ad film" style="--ar:${a.ar.toFixed(4)};--d:${i*70}ms;--bgp:url(img/ad_${a.f}.jpg)" data-v="video/ads/${a.f}.mp4" data-cap="${a.brand} · ${a.t}">
    <video muted loop playsinline preload="none" data-src="video/ads/${a.f}.mp4" poster="img/ad_${a.f}.jpg"></video>
    <div class="top"><span class="tag">Ad film</span><span class="snd"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>With sound</span></div>
-   <div class="info"><div class="wm"><img src="logos/${a.f.replace(/-\d$/,'')}.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><b style="display:none;${a.fb.replace('color:#171413','color:#fff').replace(/color:#[0-9A-Fa-f]{6}/,'color:#fff')}">${a.brand}</b></div>
+   <div class="info"><div class="wm">${HAVE.has(a.f.replace(/-\d$/,''))?`<img src="logos/${a.f.replace(/-\d$/,'')}.png" alt="" loading="lazy">`:''}<b style="${HAVE.has(a.f.replace(/-\d$/,''))?'display:none;':''}${a.fb.replace('color:#171413','color:#fff').replace(/color:#[0-9A-Fa-f]{6}/,'color:#fff')}">${a.brand}</b></div>
    <h3>${a.t}</h3><p>${a.d}</p></div></article>`; }).join('');
 
 $('#svcs').innerHTML = SERVICES.map((s,i)=>`<div class="svc ${s[2]?'hot':''} rv" style="--d:${(i%4)*70}ms"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
